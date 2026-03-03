@@ -193,6 +193,7 @@ Milvus / Pinecone / Weaviate / Chroma / pgvector 제일 최신 문서 흐름과 
 
 ## 🔗 주요 링크
 
+- [김성박님 오픈 소스 너무 잘되어 있음](https://github.com/urstory/urstory-rag?tab=readme-ov-file)
 - [pgvector GitHub](https://github.com/pgvector/pgvector)
 - [PostgreSQL 공식 문서](https://www.postgresql.org/docs/)
 - [pgvector 예제 모음](https://github.com/pgvector/pgvector-python/tree/master/examples)
